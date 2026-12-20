@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://nwm-dynamics.github.io/.com.br/sitemap.xml
